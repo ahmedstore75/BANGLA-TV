@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 221,
+    "total_channels": 218,
     "status": "success",
     "channels": [
         {
@@ -26,12 +26,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"
-        },
-        {
-            "name": "Channel S",
-            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
         },
         {
             "name": "Channel S",
@@ -124,12 +118,6 @@
             "stream_url": "http://158.69.24.53:8080/probashi_tv/index.m3u8"
         },
         {
-            "name": "Rajdhani TV SD",
-            "logo": "https://i.imgur.com/MBm2gPz.jpeg",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
-        },
-        {
             "name": "Star Jalsha HD",
             "logo": "https://i.imgur.com/IlufzR5.png",
             "group": "Bangladeshi TV",
@@ -158,6 +146,12 @@
             "logo": "https://i.imgur.com/p26iWOi.png",
             "group": "Sports Channels",
             "stream_url": "https://d2gvyg6lvauoko.cloudfront.net/230226/awakeningtv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+        },
+        {
+            "name": "beIN Sports 1 France",
+            "logo": "https://i.imgur.com/Vtk2cGI.png",
+            "group": "Sports Channels",
+            "stream_url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
         },
         {
             "name": "beIN Sports USA",
@@ -262,12 +256,6 @@
             "stream_url": "https://s7.iptv-24.net/1439/playlist.m3u8"
         },
         {
-            "name": "Eurosport 1 Spain",
-            "logo": "https://i.imgur.com/olQJgm7.png",
-            "group": "Sports Channels",
-            "stream_url": "http://45.134.141.161:2200/ARG/Eurosport_1_HD/index.m3u8"
-        },
-        {
             "name": "Eurosport 1 Turkiye",
             "logo": "https://i.imgur.com/olQJgm7.png",
             "group": "Sports Channels",
@@ -322,22 +310,10 @@
             "stream_url": "https://s7.iptv-24.net/1452/playlist.m3u8"
         },
         {
-            "name": "Eurosport 2 Spain",
-            "logo": "https://i.imgur.com/f56dHgR.png",
-            "group": "Sports Channels",
-            "stream_url": "http://45.134.141.161:2200/ARG/Eurosport_2_HD/index.m3u8"
-        },
-        {
             "name": "Eurosport 2 UK",
             "logo": "https://i.imgur.com/f56dHgR.png",
             "group": "Sports Channels",
             "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
-        },
-        {
-            "name": "Fast Sports 1",
-            "logo": "https://i.imgur.com/VmaYUcq.png",
-            "group": "Sports Channels",
-            "stream_url": "http://s7.merlive.am/Fastsports/index.m3u8"
         },
         {
             "name": "FGTV",
@@ -368,6 +344,12 @@
             "logo": "https://i.imgur.com/6x2anTA.png",
             "group": "Sports Channels",
             "stream_url": "http://37.49.224.5/stream/53/index.m3u8"
+        },
+        {
+            "name": "Sky Sports News",
+            "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
+            "group": "Sports Channels",
+            "stream_url": "http://92.118.39.47:8081/skyarena/index.m3u8"
         },
         {
             "name": "Sony Sports Ten 3 Hindi",
@@ -550,6 +532,18 @@
             "stream_url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8"
         },
         {
+            "name": "Goldmines",
+            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
+            "group": "Indian Movie Channels",
+            "stream_url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8"
+        },
+        {
+            "name": "Goldmines Movies",
+            "logo": "https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540",
+            "group": "Indian Movie Channels",
+            "stream_url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8"
+        },
+        {
             "name": "Sony Max",
             "logo": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540",
             "group": "Indian Movie Channels",
@@ -686,12 +680,6 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202",
             "group": "English Movie Channels",
             "stream_url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8"
-        },
-        {
-            "name": "HBO Asia SD",
-            "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
-            "group": "English Movie Channels",
-            "stream_url": "http://103.148.210.190:8000/play/a0s8/index.m3u8"
         },
         {
             "name": "K7 Keralam Channel",
@@ -850,12 +838,6 @@
             "stream_url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
         },
         {
-            "name": "Cartoon Network CEE Russia",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Kids Channels",
-            "stream_url": "http://s7.merlive.am/CartoonNetwork/index.m3u8"
-        },
-        {
             "name": "Cartoon Network CEE Ukraine",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
@@ -986,12 +968,6 @@
             "logo": "https://i.imgur.com/KvdFCD5.png",
             "group": "Music Channels",
             "stream_url": "https://live.x2.co.th/live/bntv.m3u8"
-        },
-        {
-            "name": "CEACOM TV",
-            "logo": "https://i.imgur.com/hutdRfk.png",
-            "group": "Music Channels",
-            "stream_url": "https://eu1.servers10.com:8081/ceacom/index.m3u8"
         },
         {
             "name": "Dare To Dream Network",
@@ -1298,6 +1274,12 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
             "group": "International News",
             "stream_url": "http://85.117.61.84/cnnturk/index.m3u8"
+        },
+        {
+            "name": "CNNj",
+            "logo": "https://i.imgur.com/Ft6wEdO.png",
+            "group": "International News",
+            "stream_url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun"
         },
         {
             "name": "France 24 Arabic",
