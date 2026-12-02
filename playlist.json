@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 218,
+    "total_channels": 206,
     "status": "success",
     "channels": [
         {
@@ -20,6 +20,12 @@
             "logo": "https://i.imgur.com/nCWgp38.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
+        },
+        {
+            "name": "Boishakhi TV",
+            "logo": "https://i.imgur.com/gxL05Y4.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
         },
         {
             "name": "Cartoon Network",
@@ -88,16 +94,16 @@
             "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
         },
         {
+            "name": "News 21 Bangla TV",
+            "logo": "https://i.imgur.com/ijuJfmd.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+        },
+        {
             "name": "Nexus TV",
             "logo": "https://i.imgur.com/XcJZKg4.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
-        },
-        {
-            "name": "Nickelodeon",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK/images/LOGO_HD/image.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "http://103.148.210.190:8000/play/a0zu"
         },
         {
             "name": "NTV",
@@ -340,22 +346,10 @@
             "stream_url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8"
         },
         {
-            "name": "Sky Sport Select",
-            "logo": "https://i.imgur.com/6x2anTA.png",
-            "group": "Sports Channels",
-            "stream_url": "http://37.49.224.5/stream/53/index.m3u8"
-        },
-        {
             "name": "Sky Sports News",
             "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
             "group": "Sports Channels",
             "stream_url": "http://92.118.39.47:8081/skyarena/index.m3u8"
-        },
-        {
-            "name": "Sony Sports Ten 3 Hindi",
-            "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0025TCMR.png?lock=720x540",
-            "group": "Sports Channels",
-            "stream_url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
         },
         {
             "name": "Star Sports Khel",
@@ -386,30 +380,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
             "group": "Sports Channels",
             "stream_url": "http://181.78.79.131:8000/play/a0mo"
-        },
-        {
-            "name": "TNT Sports 1",
-            "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
-            "group": "Sports Channels",
-            "stream_url": "http://37.49.224.5/stream/1/index.m3u8"
-        },
-        {
-            "name": "TNT Sports 2",
-            "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
-            "group": "Sports Channels",
-            "stream_url": "http://37.49.224.5/stream/2/index.m3u8"
-        },
-        {
-            "name": "TNT Sports 3",
-            "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
-            "group": "Sports Channels",
-            "stream_url": "http://37.49.224.5/stream/3/index.m3u8"
-        },
-        {
-            "name": "TNT Sports 4",
-            "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
-            "group": "Sports Channels",
-            "stream_url": "http://37.49.224.5/stream/4/index.m3u8"
         },
         {
             "name": "TNT Sports Premium ArgentinaHD",
@@ -520,12 +490,6 @@
             "stream_url": "https://video1.getstreamhosting.com:1936/8322/8322/playlist.m3u8"
         },
         {
-            "name": "B4U Movies",
-            "logo": "https://i.imgur.com/M9kMFJl.png",
-            "group": "Indian Movie Channels",
-            "stream_url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8"
-        },
-        {
             "name": "Colors Cineplex",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX/images/LOGO_HD/image.png",
             "group": "Indian Movie Channels",
@@ -562,12 +526,6 @@
             "stream_url": "https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8"
         },
         {
-            "name": "AMC Europe Romania",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
-        },
-        {
             "name": "AMC Thrillers",
             "logo": "https://i.imgur.com/EVD0aIt.png",
             "group": "English Movie Channels",
@@ -592,12 +550,6 @@
             "stream_url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8"
         },
         {
-            "name": "Cinemax  Romania",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8"
-        },
-        {
             "name": "Cinemax  West",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
             "group": "English Movie Channels",
@@ -608,24 +560,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
             "group": "English Movie Channels",
             "stream_url": "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8"
-        },
-        {
-            "name": "Cinemax 2 Central Europe",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
-            "group": "English Movie Channels",
-            "stream_url": "http://193.33.39.108:9009/play/a024"
-        },
-        {
-            "name": "Cinemax 2 Romania",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8"
-        },
-        {
-            "name": "Cinemax Central Europe",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "http://193.33.39.108:9023/play/a01b"
         },
         {
             "name": "Cinemax Classics",
@@ -652,12 +586,6 @@
             "stream_url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8"
         },
         {
-            "name": "HBO",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8"
-        },
-        {
             "name": "HBO 2",
             "logo": "https://i.imgur.com/2e3muOJ.png",
             "group": "English Movie Channels",
@@ -668,12 +596,6 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226",
             "group": "English Movie Channels",
             "stream_url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8"
-        },
-        {
-            "name": "HBO 2",
-            "logo": "https://i.imgur.com/53mBgZI.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8"
         },
         {
             "name": "HBO 3",
@@ -802,16 +724,16 @@
             "stream_url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun"
         },
         {
+            "name": "Cartoon Network  West",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+            "group": "Kids Channels",
+            "stream_url": "http://212.5.144.156:8080/cartoon/index.m3u8"
+        },
+        {
             "name": "Cartoon Network Arabic",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
             "group": "Kids Channels",
             "stream_url": "http://149.100.11.252:8000/play/a056/index.m3u8"
-        },
-        {
-            "name": "Cartoon Network CEE",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Kids Channels",
-            "stream_url": "http://193.33.39.108:9007/play/a00l"
         },
         {
             "name": "Cartoon Network CEE Bulgary",
@@ -830,12 +752,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
             "stream_url": "http://92.114.85.87:8007/play/a009"
-        },
-        {
-            "name": "Cartoon Network CEE Romania",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Kids Channels",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
         },
         {
             "name": "Cartoon Network CEE Ukraine",
@@ -862,22 +778,10 @@
             "stream_url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8"
         },
         {
-            "name": "Animal Planet",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-            "group": "Documentary & Info",
-            "stream_url": "http://37.49.224.5/stream/10/index.m3u8"
-        },
-        {
             "name": "Asharq Discovery",
             "logo": "https://i.imgur.com/Czxi7yk.png",
             "group": "Documentary & Info",
             "stream_url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
-        },
-        {
-            "name": "Discovery History",
-            "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2407.png",
-            "group": "Documentary & Info",
-            "stream_url": "http://37.49.224.5/stream/12/index.m3u8"
         },
         {
             "name": "History TV18 HD",
@@ -890,6 +794,12 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
             "group": "Documentary & Info",
             "stream_url": "http://88.212.7.14/live/id_hun/index.m3u8"
+        },
+        {
+            "name": "Investigation Discovery",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+            "group": "Documentary & Info",
+            "stream_url": "http://212.5.144.156:8080/id/index.m3u8"
         },
         {
             "name": "National Geographic",
@@ -907,19 +817,13 @@
             "name": "National Geographic",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary & Info",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8"
+            "stream_url": "http://212.5.144.156:8080/natgeo/index.m3u8"
         },
         {
             "name": "National Geographic Wild",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
             "group": "Documentary & Info",
             "stream_url": "http://92.114.85.87:8010/play/a005/index.m3u8"
-        },
-        {
-            "name": "National Geographic Wild  HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-            "group": "Documentary & Info",
-            "stream_url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
         },
         {
             "name": "3ABN Proclaim! Network",
@@ -1042,6 +946,12 @@
             "stream_url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8"
         },
         {
+            "name": "OM TV",
+            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png",
+            "group": "Music Channels",
+            "stream_url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8"
+        },
+        {
             "name": "Payam TV",
             "logo": "https://i.imgur.com/qySEibb.png",
             "group": "Music Channels",
@@ -1130,6 +1040,12 @@
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png",
             "group": "Music Channels",
             "stream_url": "https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8"
+        },
+        {
+            "name": "A2 CNN",
+            "logo": "https://i.imgur.com/TgO3Lzi.png",
+            "group": "International News",
+            "stream_url": "https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8"
         },
         {
             "name": "Aaj Tak",
@@ -1228,6 +1144,12 @@
             "stream_url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8"
         },
         {
+            "name": "CNN HD",
+            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png",
+            "group": "International News",
+            "stream_url": "http://212.5.144.156:8080/cnn/index.m3u8"
+        },
+        {
             "name": "CNN Headlines",
             "logo": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
             "group": "International News",
@@ -1280,6 +1202,12 @@
             "logo": "https://i.imgur.com/Ft6wEdO.png",
             "group": "International News",
             "stream_url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun"
+        },
+        {
+            "name": "France 24",
+            "logo": "https://i.imgur.com/u8N6uoj.png",
+            "group": "International News",
+            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007"
         },
         {
             "name": "France 24 Arabic",
