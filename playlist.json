@@ -1,8 +1,14 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 207,
+    "total_channels": 214,
     "status": "success",
     "channels": [
+        {
+            "name": "Ananda TV",
+            "logo": "https://i.imgur.com/jkbo7Qe.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
+        },
         {
             "name": "Azan TV",
             "logo": "https://i.imgur.com/JlqS6I4.jpeg",
@@ -56,12 +62,6 @@
             "logo": "https://i.imgur.com/25eWjX2.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
-        },
-        {
-            "name": "M3U World 4K",
-            "logo": "https://i.imgur.com/9V6lrgV.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
         },
         {
             "name": "Madani Channel Bangla",
@@ -376,6 +376,24 @@
             "stream_url": "http://181.78.79.131:8000/play/a0q9"
         },
         {
+            "name": "Vinh Long TV 1",
+            "logo": "https://i.imgur.com/5YFsqPx.png",
+            "group": "Sports Channels",
+            "stream_url": "https://dethich.pw/thvl1/index.m3u8"
+        },
+        {
+            "name": "Vinh Long TV 3",
+            "logo": "https://i.imgur.com/OQXEhqu.png",
+            "group": "Sports Channels",
+            "stream_url": "https://dethich.pw/thvl3/index.m3u8"
+        },
+        {
+            "name": "Vinh Long TV 4",
+            "logo": "https://i.imgur.com/ARhIkvR.png",
+            "group": "Sports Channels",
+            "stream_url": "https://dethich.pw/thvl4/index.m3u8"
+        },
+        {
             "name": "Vinh Long TV 5",
             "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
             "group": "Sports Channels",
@@ -392,6 +410,12 @@
             "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
             "group": "Islamic TV",
             "stream_url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+        },
+        {
+            "name": "Al Sunnah Al Nabawiyah TV",
+            "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
+            "group": "Islamic TV",
+            "stream_url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
         },
         {
             "name": "Alquran",
@@ -544,10 +568,22 @@
             "stream_url": "http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8"
         },
         {
+            "name": "Cinemax 2 Central Europe",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
+            "group": "English Movie Channels",
+            "stream_url": "http://193.33.39.108:9009/play/a024"
+        },
+        {
             "name": "Cinemax 2 Romania",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
             "group": "English Movie Channels",
             "stream_url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8"
+        },
+        {
+            "name": "Cinemax Central Europe",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
+            "group": "English Movie Channels",
+            "stream_url": "http://193.33.39.108:9023/play/a01b"
         },
         {
             "name": "Cinemax Classics",
@@ -740,6 +776,12 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
             "group": "Kids Channels",
             "stream_url": "http://149.100.11.252:8000/play/a056/index.m3u8"
+        },
+        {
+            "name": "Cartoon Network CEE",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+            "group": "Kids Channels",
+            "stream_url": "http://193.33.39.108:9007/play/a00l"
         },
         {
             "name": "Cartoon Network CEE Bulgary",
