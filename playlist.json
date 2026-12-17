@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 228,
+    "total_channels": 231,
     "status": "success",
     "channels": [
         {
@@ -29,15 +29,15 @@
         },
         {
             "name": "Channel S",
-            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
-        },
-        {
-            "name": "Channel S",
             "logo": "https://i.imgur.com/hJxFLvF.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
+        },
+        {
+            "name": "Channel S",
+            "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
         },
         {
             "name": "Deshi TV",
@@ -122,12 +122,6 @@
             "logo": "https://i.imgur.com/Asu5pE9.png",
             "group": "Sports Channels",
             "stream_url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
-        },
-        {
-            "name": "Arirang TV HD",
-            "logo": "https://i.imgur.com/Asu5pE9.png",
-            "group": "Sports Channels",
-            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=111"
         },
         {
             "name": "Awakening TV",
@@ -382,12 +376,6 @@
             "stream_url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8"
         },
         {
-            "name": "Gugbang TV",
-            "logo": "https://i.imgur.com/f1tz5fg.png",
-            "group": "Sports Channels",
-            "stream_url": "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8"
-        },
-        {
             "name": "King TV",
             "logo": "https://i.imgur.com/dujrwRE.png",
             "group": "Sports Channels",
@@ -442,22 +430,10 @@
             "stream_url": "http://181.78.79.131:8000/play/a0q9"
         },
         {
-            "name": "Vinh Long TV 1",
-            "logo": "https://i.imgur.com/5YFsqPx.png",
+            "name": "TNT Sports Premium HD",
+            "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
             "group": "Sports Channels",
-            "stream_url": "https://dethich.pw/thvl1/index.m3u8"
-        },
-        {
-            "name": "Vinh Long TV 3",
-            "logo": "https://i.imgur.com/OQXEhqu.png",
-            "group": "Sports Channels",
-            "stream_url": "https://dethich.pw/thvl3/index.m3u8"
-        },
-        {
-            "name": "Vinh Long TV 4",
-            "logo": "https://i.imgur.com/ARhIkvR.png",
-            "group": "Sports Channels",
-            "stream_url": "https://dethich.pw/thvl4/index.m3u8"
+            "stream_url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
         },
         {
             "name": "Vinh Long TV 5",
@@ -481,13 +457,13 @@
             "name": "Al Quran Al Kareem TV",
             "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
             "group": "Islamic TV",
-            "stream_url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+            "stream_url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
         },
         {
             "name": "Al Sunnah Al Nabawiyah TV",
             "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
             "group": "Islamic TV",
-            "stream_url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
+            "stream_url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
         },
         {
             "name": "Alquran",
@@ -731,9 +707,21 @@
         },
         {
             "name": "HBO 3",
+            "logo": "https://i.imgur.com/3QIHh2V.png",
+            "group": "English Movie Channels",
+            "stream_url": "http://185.227.34.179:8080/hbo-3-hd/index.m3u8"
+        },
+        {
+            "name": "HBO 3",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202",
             "group": "English Movie Channels",
             "stream_url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8"
+        },
+        {
+            "name": "HBO 3",
+            "logo": "https://i.imgur.com/3QIHh2V.png",
+            "group": "English Movie Channels",
+            "stream_url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8"
         },
         {
             "name": "HBO Asia HD",
@@ -880,6 +868,12 @@
             "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8"
         },
         {
+            "name": "Cartoon Network",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+            "group": "Kids Channels",
+            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+        },
+        {
             "name": "Cartoon Network  HD East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
@@ -926,6 +920,12 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary & Info",
             "stream_url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8"
+        },
+        {
+            "name": "Animal Planet",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+            "group": "Documentary & Info",
+            "stream_url": "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
         },
         {
             "name": "Animal Planet  HD",
@@ -1054,6 +1054,12 @@
             "stream_url": "https://live.x2.co.th/live/bntv.m3u8"
         },
         {
+            "name": "CEACOM TV",
+            "logo": "https://i.imgur.com/hutdRfk.png",
+            "group": "Music Channels",
+            "stream_url": "https://eu1.servers10.com:8081/ceacom/index.m3u8"
+        },
+        {
             "name": "Dare To Dream Network",
             "logo": "https://i.imgur.com/oNUpXA9.png",
             "group": "Music Channels",
@@ -1102,6 +1108,12 @@
             "stream_url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"
         },
         {
+            "name": "M-Net Info",
+            "logo": "https://i.ibb.co/0fnY2cj/IMG-20230419-161527.jpg",
+            "group": "Music Channels",
+            "stream_url": "https://live.mnet.mk/hls/mnet-info.m3u8"
+        },
+        {
             "name": "M-Net Sport",
             "logo": "https://i.imgur.com/7k8ar1Z.png",
             "group": "Music Channels",
@@ -1124,6 +1136,12 @@
             "logo": "",
             "group": "Music Channels",
             "stream_url": "https://afghantv.app/hls2/muslimnetwork/index.m3u8"
+        },
+        {
+            "name": "Nijam TV",
+            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
+            "group": "Music Channels",
+            "stream_url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8"
         },
         {
             "name": "Payam TV",
