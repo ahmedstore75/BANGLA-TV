@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 239,
+    "total_channels": 233,
     "status": "success",
     "channels": [
         {
@@ -29,15 +29,15 @@
         },
         {
             "name": "Channel S",
-            "logo": "https://i.imgur.com/hJxFLvF.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
-        },
-        {
-            "name": "Channel S",
             "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+        },
+        {
+            "name": "Channel S",
+            "logo": "https://i.imgur.com/hJxFLvF.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
         },
         {
             "name": "Deshi TV",
@@ -154,22 +154,34 @@
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
         },
         {
+            "name": "beIN Sports 1 Turk",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/2/27/BeinSports1.svg/revision/latest?cb=20230910184457",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+        },
+        {
             "name": "beIN Sports 2",
             "logo": "https://i.imgur.com/vUJZSvs.png",
             "group": "Sports Channels",
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
         },
         {
-            "name": "beIN Sports 2 France",
-            "logo": "https://i.imgur.com/vUJZSvs.png",
+            "name": "beIN Sports 2 Turk",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720",
             "group": "Sports Channels",
-            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+            "stream_url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
         },
         {
             "name": "beIN Sports 3",
             "logo": "https://i.imgur.com/UYSMao3.png",
             "group": "Sports Channels",
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports 3 Turk",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
         },
         {
             "name": "beIN Sports 4",
@@ -208,12 +220,6 @@
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8"
         },
         {
-            "name": "beIN Sports English 2",
-            "logo": "https://i.imgur.com/dWNbCyx.png",
-            "group": "Sports Channels",
-            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
-        },
-        {
             "name": "beIN Sports News",
             "logo": "https://i.imgur.com/ZNjQzR5.png",
             "group": "Sports Channels",
@@ -236,6 +242,48 @@
             "logo": "https://i.imgur.com/08Y2CW1.png",
             "group": "Sports Channels",
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 3",
+            "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 4",
+            "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 5",
+            "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 6",
+            "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 7",
+            "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 8",
+            "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports Xtra 9",
+            "logo": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
+            "group": "Sports Channels",
+            "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8"
         },
         {
             "name": "beIN SPORTS XTRA en Espanol",
@@ -382,6 +430,12 @@
             "stream_url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8"
         },
         {
+            "name": "Gugbang TV",
+            "logo": "https://i.imgur.com/f1tz5fg.png",
+            "group": "Sports Channels",
+            "stream_url": "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8"
+        },
+        {
             "name": "King TV",
             "logo": "https://i.imgur.com/dujrwRE.png",
             "group": "Sports Channels",
@@ -416,18 +470,6 @@
             "logo": "https://dtil.tmsimg.com/assets/s143927_ld_h15_aa.png?lock=720x540",
             "group": "Sports Channels",
             "stream_url": "https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8"
-        },
-        {
-            "name": "TNT Sports",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-            "group": "Sports Channels",
-            "stream_url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
-        },
-        {
-            "name": "TNT Sports  SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",
-            "group": "Sports Channels",
-            "stream_url": "http://181.78.79.131:8000/play/a0mo"
         },
         {
             "name": "TNT Sports Premium ArgentinaHD",
@@ -628,12 +670,6 @@
             "stream_url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8"
         },
         {
-            "name": "Cinemax",
-            "logo": "https://i.imgur.com/cZWoJWD.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-        },
-        {
             "name": "Cinemax  Romania",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
             "group": "English Movie Channels",
@@ -694,12 +730,6 @@
             "stream_url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8"
         },
         {
-            "name": "HBO  HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-        },
-        {
             "name": "HBO 2",
             "logo": "https://i.imgur.com/2e3muOJ.png",
             "group": "English Movie Channels",
@@ -710,12 +740,6 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226",
             "group": "English Movie Channels",
             "stream_url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8"
-        },
-        {
-            "name": "HBO 2",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
         },
         {
             "name": "HBO 2",
@@ -746,24 +770,6 @@
             "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
             "group": "English Movie Channels",
             "stream_url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd"
-        },
-        {
-            "name": "HBO Mundi",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
-        },
-        {
-            "name": "HBO Pop",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
-        },
-        {
-            "name": "HBO Signature",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
         },
         {
             "name": "K7 Keralam Channel",
@@ -898,12 +904,6 @@
             "stream_url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
         },
         {
-            "name": "Cartoon Network  West",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Kids Channels",
-            "stream_url": "http://212.5.144.156:8080/cartoon/index.m3u8"
-        },
-        {
             "name": "Cartoon Network Arabic",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cartoon_Network_Arabic_logo.png/960px-Cartoon_Network_Arabic_logo.png",
             "group": "Kids Channels",
@@ -952,12 +952,6 @@
             "stream_url": "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
         },
         {
-            "name": "Animal Planet  HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-            "group": "Documentary & Info",
-            "stream_url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
-        },
-        {
             "name": "Animal Planet Europe",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary & Info",
@@ -982,18 +976,6 @@
             "stream_url": "http://88.212.7.14/live/id_hun/index.m3u8"
         },
         {
-            "name": "Investigation Discovery",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-            "group": "Documentary & Info",
-            "stream_url": "http://212.5.144.156:8080/id/index.m3u8"
-        },
-        {
-            "name": "Investigation Discovery",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-            "group": "Documentary & Info",
-            "stream_url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
-        },
-        {
             "name": "Investigation Discovery Europe",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
             "group": "Documentary & Info",
@@ -1004,12 +986,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary & Info",
             "stream_url": "http://138.121.15.230:9002/NAT-GEO/index.m3u8"
-        },
-        {
-            "name": "National Geographic",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-            "group": "Documentary & Info",
-            "stream_url": "http://212.5.144.156:8080/natgeo/index.m3u8"
         },
         {
             "name": "National Geographic",
@@ -1172,12 +1148,6 @@
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
             "group": "Music Channels",
             "stream_url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8"
-        },
-        {
-            "name": "OM TV",
-            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png",
-            "group": "Music Channels",
-            "stream_url": "https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8"
         },
         {
             "name": "Payam TV",
@@ -1346,12 +1316,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png",
             "group": "International News",
             "stream_url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8"
-        },
-        {
-            "name": "CNN HD",
-            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNN.png",
-            "group": "International News",
-            "stream_url": "http://212.5.144.156:8080/cnn/index.m3u8"
         },
         {
             "name": "CNN Headlines",
