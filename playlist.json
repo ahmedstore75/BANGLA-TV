@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 236,
+    "total_channels": 239,
     "status": "success",
     "channels": [
         {
@@ -166,6 +166,12 @@
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
         },
         {
+            "name": "beIN Sports 2 France",
+            "logo": "https://i.imgur.com/vUJZSvs.png",
+            "group": "Sports Channels",
+            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+        },
+        {
             "name": "beIN Sports 2 Turk",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720",
             "group": "Sports Channels",
@@ -218,6 +224,12 @@
             "logo": "https://i.imgur.com/uqVwDrB.png",
             "group": "Sports Channels",
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8"
+        },
+        {
+            "name": "beIN Sports English 2",
+            "logo": "https://i.imgur.com/dWNbCyx.png",
+            "group": "Sports Channels",
+            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
         },
         {
             "name": "beIN Sports News",
@@ -580,6 +592,12 @@
             "stream_url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8"
         },
         {
+            "name": "Quran TV",
+            "logo": "https://upload.wikimedia.org/wikipedia/fa/d/df/Quarntvlogo.png",
+            "group": "Islamic TV",
+            "stream_url": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8"
+        },
+        {
             "name": "The Islamic Network",
             "logo": "https://i.imgur.com/EtQolw6.png",
             "group": "Islamic TV",
@@ -883,13 +901,13 @@
             "name": "Cartoon Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
-            "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8"
+            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
         },
         {
             "name": "Cartoon Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
-            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+            "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8"
         },
         {
             "name": "Cartoon Network  HD East",
