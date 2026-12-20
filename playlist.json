@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 250,
+    "total_channels": 249,
     "status": "success",
     "channels": [
         {
@@ -38,12 +38,6 @@
             "logo": "https://i.imgur.com/PzqzgMm.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
-        },
-        {
-            "name": "Disney International HD",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
         },
         {
             "name": "Ekushey TV",
@@ -178,12 +172,6 @@
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
         },
         {
-            "name": "beIN Sports 2 France",
-            "logo": "https://i.imgur.com/vUJZSvs.png",
-            "group": "Sports Channels",
-            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
-        },
-        {
             "name": "beIN Sports 2 Turk",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/4/40/BeinSports2.svg/revision/latest?cb=20230910185720",
             "group": "Sports Channels",
@@ -236,12 +224,6 @@
             "logo": "https://i.imgur.com/uqVwDrB.png",
             "group": "Sports Channels",
             "stream_url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8"
-        },
-        {
-            "name": "beIN Sports English 2",
-            "logo": "https://i.imgur.com/dWNbCyx.png",
-            "group": "Sports Channels",
-            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
         },
         {
             "name": "beIN Sports News",
@@ -814,6 +796,12 @@
             "stream_url": "https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd"
         },
         {
+            "name": "K7 Keralam Channel",
+            "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10",
+            "group": "English Movie Channels",
+            "stream_url": "https://live.skystream.in/live/keralam2742/index.m3u8"
+        },
+        {
             "name": "Khushboo Bangla",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA/images/LOGO_HD/image.png",
             "group": "English Movie Channels",
@@ -922,6 +910,12 @@
             "stream_url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
         },
         {
+            "name": "Sony Aath",
+            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_8/images/LOGO_HD/image.png",
+            "group": "Kolkata Bangla",
+            "stream_url": "http://27.124.71.27/Sony_Aath/index.m3u8"
+        },
+        {
             "name": "TV9 Bangla",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png",
             "group": "Kolkata Bangla",
@@ -937,6 +931,12 @@
             "name": "Cartoon Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
+            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+        },
+        {
+            "name": "Cartoon Network",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+            "group": "Kids Channels",
             "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8"
         },
         {
@@ -944,12 +944,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
             "stream_url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
-        },
-        {
-            "name": "Cartoon Network",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Kids Channels",
-            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
         },
         {
             "name": "Cartoon Network  West",
@@ -1150,12 +1144,6 @@
             "stream_url": "https://live.x2.co.th/live/bntv.m3u8"
         },
         {
-            "name": "CEACOM TV",
-            "logo": "https://i.imgur.com/hutdRfk.png",
-            "group": "Music Channels",
-            "stream_url": "https://eu1.servers10.com:8081/ceacom/index.m3u8"
-        },
-        {
             "name": "Dare To Dream Network",
             "logo": "https://i.imgur.com/oNUpXA9.png",
             "group": "Music Channels",
@@ -1262,6 +1250,12 @@
             "logo": "https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540",
             "group": "Music Channels",
             "stream_url": "https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8"
+        },
+        {
+            "name": "Sangkem TV",
+            "logo": "https://i.imgur.com/728fAcC.png",
+            "group": "Music Channels",
+            "stream_url": "https://live.sangkemtv.com/memfs/sangkem.m3u8"
         },
         {
             "name": "Sercem TV",
@@ -1474,12 +1468,6 @@
             "stream_url": "http://85.117.61.84/cnnturk/index.m3u8"
         },
         {
-            "name": "France 24",
-            "logo": "https://i.imgur.com/u8N6uoj.png",
-            "group": "International News",
-            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007"
-        },
-        {
             "name": "France 24 Arabic",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
             "group": "International News",
@@ -1502,6 +1490,12 @@
             "logo": "https://dtil.tmsimg.com/assets/s154895_ld_h15_aa.png?lock=720x540",
             "group": "International News",
             "stream_url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8"
+        },
+        {
+            "name": "NDTV India",
+            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
+            "group": "International News",
+            "stream_url": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8"
         }
     ]
 }
