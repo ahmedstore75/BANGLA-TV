@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 211,
+    "total_channels": 207,
     "status": "success",
     "channels": [
         {
@@ -29,15 +29,15 @@
         },
         {
             "name": "Channel S",
-            "logo": "https://i.imgur.com/hJxFLvF.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
-        },
-        {
-            "name": "Channel S",
             "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+        },
+        {
+            "name": "Channel S",
+            "logo": "https://i.imgur.com/hJxFLvF.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
         },
         {
             "name": "Deshi TV",
@@ -56,6 +56,12 @@
             "logo": "https://i.imgur.com/lRpkGHj.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://ekusheyserver.com/etvlivesn.m3u8"
+        },
+        {
+            "name": "M3U World 4K",
+            "logo": "https://i.imgur.com/9V6lrgV.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
         },
         {
             "name": "Madani Channel Bangla",
@@ -136,28 +142,10 @@
             "stream_url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
         },
         {
-            "name": "Arirang TV HD",
-            "logo": "https://i.imgur.com/Asu5pE9.png",
-            "group": "Sports Channels",
-            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=111"
-        },
-        {
             "name": "Awakening TV",
             "logo": "https://i.imgur.com/p26iWOi.png",
             "group": "Sports Channels",
             "stream_url": "https://d2gvyg6lvauoko.cloudfront.net/230226/awakeningtv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-        },
-        {
-            "name": "beIN Sports 2 France",
-            "logo": "https://i.imgur.com/vUJZSvs.png",
-            "group": "Sports Channels",
-            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
-        },
-        {
-            "name": "beIN Sports English 2",
-            "logo": "https://i.imgur.com/dWNbCyx.png",
-            "group": "Sports Channels",
-            "stream_url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540"
         },
         {
             "name": "beIN SPORTS XTRA",
@@ -170,12 +158,6 @@
             "logo": "https://i.imgur.com/V562tpO.png",
             "group": "Sports Channels",
             "stream_url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8"
-        },
-        {
-            "name": "BIG TV",
-            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png",
-            "group": "Sports Channels",
-            "stream_url": "https://stream.ottlive.co.in/bigtv/index.m3u8"
         },
         {
             "name": "Big TV 24x7",
@@ -356,12 +338,6 @@
             "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
             "group": "Sports Channels",
             "stream_url": "http://181.78.79.131:8000/play/a0q9"
-        },
-        {
-            "name": "Vinh Long TV 5",
-            "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
-            "group": "Sports Channels",
-            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=91"
         },
         {
             "name": "Willow Sports",
@@ -814,6 +790,12 @@
             "stream_url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
         },
         {
+            "name": "Discovery Science",
+            "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+            "group": "Documentary & Info",
+            "stream_url": "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+        },
+        {
             "name": "History TV18 HD",
             "logo": "https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540",
             "group": "Documentary & Info",
@@ -830,6 +812,12 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
             "group": "Documentary & Info",
             "stream_url": "http://212.5.144.156:8080/id/index.m3u8"
+        },
+        {
+            "name": "Investigation Discovery Europe",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+            "group": "Documentary & Info",
+            "stream_url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
         },
         {
             "name": "National Geographic",
@@ -914,12 +902,6 @@
             "logo": "https://i.imgur.com/KvdFCD5.png",
             "group": "Music Channels",
             "stream_url": "https://live.x2.co.th/live/bntv.m3u8"
-        },
-        {
-            "name": "CEACOM TV",
-            "logo": "https://i.imgur.com/hutdRfk.png",
-            "group": "Music Channels",
-            "stream_url": "https://eu1.servers10.com:8081/ceacom/index.m3u8"
         },
         {
             "name": "Dare To Dream Network",
@@ -1198,6 +1180,12 @@
             "stream_url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
         },
         {
+            "name": "CNN International MENA",
+            "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
+            "group": "International News",
+            "stream_url": "http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8"
+        },
+        {
             "name": "CNN International North America",
             "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png",
             "group": "International News",
@@ -1234,22 +1222,10 @@
             "stream_url": "http://85.117.61.84/cnnturk/index.m3u8"
         },
         {
-            "name": "France 24",
-            "logo": "https://i.imgur.com/u8N6uoj.png",
-            "group": "International News",
-            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007"
-        },
-        {
             "name": "France 24 Arabic",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
             "group": "International News",
             "stream_url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8"
-        },
-        {
-            "name": "France 24 English",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png",
-            "group": "International News",
-            "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=96"
         },
         {
             "name": "India Today",
