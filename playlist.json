@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 242,
+    "total_channels": 245,
     "status": "success",
     "channels": [
         {
@@ -80,6 +80,12 @@
             "logo": "https://i.imgur.com/475qK5T.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
+        },
+        {
+            "name": "News 21 Bangla TV",
+            "logo": "https://i.imgur.com/ijuJfmd.png",
+            "group": "Bangladeshi TV",
+            "stream_url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
         },
         {
             "name": "Peace TV Bangla",
@@ -514,6 +520,12 @@
             "stream_url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
         },
         {
+            "name": "Ahlou Sunnah TV",
+            "logo": "https://sunnahmediagroupe.com/logo.webp",
+            "group": "Islamic TV",
+            "stream_url": "https://tv.sunnahmediagroupe.com/index.m3u8"
+        },
+        {
             "name": "Alquran",
             "logo": "https://i.imgur.com/lqVwrAF.png",
             "group": "Islamic TV",
@@ -808,6 +820,18 @@
             "stream_url": "https://jmp2.uk/stvp-IN460001373"
         },
         {
+            "name": "now Baogu Movies",
+            "logo": "https://i.imgur.com/3BnztrM.png",
+            "group": "English Movie Channels",
+            "stream_url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+        },
+        {
+            "name": "now Baogu Superstars",
+            "logo": "https://i.imgur.com/d2atGOi.png",
+            "group": "English Movie Channels",
+            "stream_url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
+        },
+        {
             "name": "Paramount Movie Channel",
             "logo": "https://i.imgur.com/sj5h9bl.png",
             "group": "English Movie Channels",
@@ -907,13 +931,13 @@
             "name": "Cartoon Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
-            "stream_url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8"
+            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
         },
         {
             "name": "Cartoon Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
-            "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+            "stream_url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8"
         },
         {
             "name": "Cartoon Network Arabic",
@@ -1090,12 +1114,6 @@
             "stream_url": "https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8"
         },
         {
-            "name": "Adhyatm TV",
-            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Adhyatam_TV.png",
-            "group": "Music Channels",
-            "stream_url": "https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8"
-        },
-        {
             "name": "Adoram TV",
             "logo": "https://i.imgur.com/uU01KHz.png",
             "group": "Music Channels",
@@ -1136,6 +1154,12 @@
             "logo": "https://i.imgur.com/oNUpXA9.png",
             "group": "Music Channels",
             "stream_url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8"
+        },
+        {
+            "name": "Dream TV",
+            "logo": "https://i.imgur.com/XRUDhqQ.png",
+            "group": "Music Channels",
+            "stream_url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8"
         },
         {
             "name": "EWTN/Bonum TV",
@@ -1196,6 +1220,12 @@
             "logo": "",
             "group": "Music Channels",
             "stream_url": "https://afghantv.app/hls2/muslimnetwork/index.m3u8"
+        },
+        {
+            "name": "Nijam TV",
+            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
+            "group": "Music Channels",
+            "stream_url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8"
         },
         {
             "name": "Payam TV",
@@ -1268,12 +1298,6 @@
             "logo": "https://papaji.freetvindia.com/media/channels/Valam_TV.png",
             "group": "Music Channels",
             "stream_url": "http://cabletv.valamtv.in/hls/stream0.m3u8"
-        },
-        {
-            "name": "Velicham TV",
-            "logo": "https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png",
-            "group": "Music Channels",
-            "stream_url": "https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8"
         },
         {
             "name": "Zoom",
@@ -1358,12 +1382,6 @@
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
             "group": "International News",
             "stream_url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8"
-        },
-        {
-            "name": "BBC News South Asia",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
-            "group": "International News",
-            "stream_url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8"
         },
         {
             "name": "BBC News UK HD",
