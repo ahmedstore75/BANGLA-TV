@@ -1,6 +1,6 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 213,
+    "total_channels": 211,
     "status": "success",
     "channels": [
         {
@@ -286,12 +286,6 @@
             "stream_url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8"
         },
         {
-            "name": "Gugbang TV",
-            "logo": "https://i.imgur.com/f1tz5fg.png",
-            "group": "Sports Channels",
-            "stream_url": "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8"
-        },
-        {
             "name": "King TV",
             "logo": "https://i.imgur.com/dujrwRE.png",
             "group": "Sports Channels",
@@ -368,6 +362,12 @@
             "logo": "https://i.imgur.com/ARhIkvR.png",
             "group": "Sports Channels",
             "stream_url": "https://dethich.pw/thvl4/index.m3u8"
+        },
+        {
+            "name": "Vinh Long TV 5",
+            "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
+            "group": "Sports Channels",
+            "stream_url": "https://dethich.pw/thvl5/index.m3u8"
         },
         {
             "name": "Willow Sports",
@@ -670,22 +670,10 @@
             "stream_url": "https://jmp2.uk/stvp-IN460001373"
         },
         {
-            "name": "Paramount Movie Channel",
-            "logo": "https://i.imgur.com/sj5h9bl.png",
-            "group": "English Movie Channels",
-            "stream_url": "https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8"
-        },
-        {
             "name": "Paramount Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
             "group": "English Movie Channels",
             "stream_url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8"
-        },
-        {
-            "name": "Paramount+ Picks",
-            "logo": "https://images.pluto.tv/channels/5ff8c708653d080007361b14/featuredImage.jpg",
-            "group": "English Movie Channels",
-            "stream_url": "https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8"
         },
         {
             "name": "Pure Flix TV",
@@ -739,6 +727,12 @@
             "name": "Cartoon Network",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
+            "stream_url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
+        },
+        {
+            "name": "Cartoon Network",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+            "group": "Kids Channels",
             "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8"
         },
         {
@@ -746,12 +740,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Kids Channels",
             "stream_url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
-        },
-        {
-            "name": "Cartoon Network",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Kids Channels",
-            "stream_url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
         },
         {
             "name": "Cartoon Network Arabic",
@@ -934,12 +922,6 @@
             "stream_url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8"
         },
         {
-            "name": "Bhagyam TV",
-            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png",
-            "group": "Music Channels",
-            "stream_url": "https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8"
-        },
-        {
             "name": "Boonniyom TV",
             "logo": "https://i.imgur.com/KvdFCD5.png",
             "group": "Music Channels",
@@ -992,6 +974,12 @@
             "logo": "https://i.imgur.com/M1Ee79b.png",
             "group": "Music Channels",
             "stream_url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8"
+        },
+        {
+            "name": "M-Net Info",
+            "logo": "https://i.ibb.co/0fnY2cj/IMG-20230419-161527.jpg",
+            "group": "Music Channels",
+            "stream_url": "https://live.mnet.mk/hls/mnet-info.m3u8"
         },
         {
             "name": "M-Net Sport",
