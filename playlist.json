@@ -1,14 +1,8 @@
 {
     "playlist_name": "Ahmed Store",
-    "total_channels": 216,
+    "total_channels": 212,
     "status": "success",
     "channels": [
-        {
-            "name": "Azan TV",
-            "logo": "https://i.imgur.com/JlqS6I4.jpeg",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
-        },
         {
             "name": "Boishakhi TV",
             "logo": "https://i.imgur.com/gxL05Y4.png",
@@ -38,12 +32,6 @@
             "logo": "https://i.imgur.com/lRpkGHj.png",
             "group": "Bangladeshi TV",
             "stream_url": "https://ekusheyserver.com/etvlivesn.m3u8"
-        },
-        {
-            "name": "M3U World 4K",
-            "logo": "https://i.imgur.com/9V6lrgV.png",
-            "group": "Bangladeshi TV",
-            "stream_url": "https://m3uworld4k.paid4k.workers.dev/index.m3u8"
         },
         {
             "name": "Madani Channel Bangla",
@@ -571,12 +559,6 @@
             "name": "HBO",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
             "group": "English Movie Channels",
-            "stream_url": "http://tvsen7.aynascope.net/hbo/index.m3u8"
-        },
-        {
-            "name": "HBO",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
-            "group": "English Movie Channels",
             "stream_url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8"
         },
         {
@@ -950,12 +932,6 @@
             "logo": "https://i.imgur.com/oNUpXA9.png",
             "group": "Music Channels",
             "stream_url": "https://3abn.bozztv.com/3abn2/d2d_live/smil:d2d_live.smil/playlist.m3u8"
-        },
-        {
-            "name": "Dream TV",
-            "logo": "https://i.imgur.com/XRUDhqQ.png",
-            "group": "Music Channels",
-            "stream_url": "https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8"
         },
         {
             "name": "EWTN/Bonum TV",
